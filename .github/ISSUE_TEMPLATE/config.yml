@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Try a quotation in the browser
+    url: https://groundedextraction.com
+    about: Runs gtrex in your browser. The text you type stays there.

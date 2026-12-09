@@ -1,0 +1,5 @@
+{
+  "name": "gtrex",
+  "version": "1.4.9",
+  "description": "Wires gTrex quotation verification, certificates, run manifests, export audit and a CI gate into an LLM extraction pipeline"
+}

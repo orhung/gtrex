@@ -1,0 +1,515 @@
+{
+ "prefix": {
+  "g": "https://pypi.org/project/gtrex/prov#"
+ },
+ "entity": {
+  "g:manifest-e7f3cb264417247b-9554c9faeea937ee": {
+   "prov:type": {
+    "$": "prov:Bundle",
+    "type": "prov:QUALIFIED_NAME"
+   },
+   "g:schema": "gtrex/manifest/1"
+  }
+ },
+ "bundle": {
+  "g:manifest-e7f3cb264417247b-9554c9faeea937ee": {
+   "entity": {
+    "g:policy-e7f3cb264417247b": {
+     "prov:type": {
+      "$": "prov:Plan",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "g:fingerprint": "e7f3cb264417247b",
+     "g:acceptThrough": "case",
+     "g:verifierRevision": {
+      "$": "7",
+      "type": "xsd:int"
+     }
+    },
+    "g:source-bfc604e816605b16": {
+     "prov:type": {
+      "$": "g:SourceText",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "g:sha256": "bfc604e816605b16a20927148b743a73a2ecb374016ca8333a7233ba74a3b5d7"
+    },
+    "g:claim-14ccfc16311f48fc": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The reading room opened on 212 days this year.",
+     "g:sha256": "14ccfc16311f48fcec6f0d8349cd574d6f7c219bf88bf94903b10a06e19d2bd9"
+    },
+    "g:span-q1": {
+     "g:verdict": "grounded",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "g:tier": "exact",
+     "prov:type": {
+      "$": "g:CertifiedSpan",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The reading room opened on 212 days this year.",
+     "g:start": {
+      "$": "35",
+      "type": "xsd:int"
+     },
+     "g:end": {
+      "$": "81",
+      "type": "xsd:int"
+     },
+     "prov:location": "char=35,81"
+    },
+    "g:claim-50f7b34671a8ba2b": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "Members borrowed 4,860 books, and the mobile shelf visited nine villages.",
+     "g:sha256": "50f7b34671a8ba2bebe139c38feec7e8e554c565a7bc4355b2c63d1849791139"
+    },
+    "g:span-q2": {
+     "g:verdict": "grounded",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "g:tier": "whitespace",
+     "prov:type": {
+      "$": "g:CertifiedSpan",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "Members borrowed 4,860\nbooks, and the mobile shelf visited nine villages.",
+     "g:start": {
+      "$": "82",
+      "type": "xsd:int"
+     },
+     "g:end": {
+      "$": "155",
+      "type": "xsd:int"
+     },
+     "prov:location": "char=82,155"
+    },
+    "g:claim-4156d94c364c640a": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The committee \"does not plan\" to close the room on Saturdays.",
+     "g:sha256": "4156d94c364c640a21778a0e3efddafb7ff0d9654a8b548fc88c5518ee9e6f10"
+    },
+    "g:span-q3": {
+     "g:verdict": "grounded",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "g:tier": "typography",
+     "prov:type": {
+      "$": "g:CertifiedSpan",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The committee “does not plan” to close the\nroom on Saturdays.",
+     "g:start": {
+      "$": "254",
+      "type": "xsd:int"
+     },
+     "g:end": {
+      "$": "315",
+      "type": "xsd:int"
+     },
+     "prov:location": "char=254,315"
+    },
+    "g:claim-2f4868854c7b2ade": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "late fees fell to 38 crowns, and the fines box was emptied twice.",
+     "g:sha256": "2f4868854c7b2ade4116688a47b8a92d7c5b50846e63083a192b5b9c88529770"
+    },
+    "g:span-q4": {
+     "g:verdict": "grounded",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "g:tier": "case",
+     "prov:type": {
+      "$": "g:CertifiedSpan",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "Late fees fell to 38 crowns, and the fines box was emptied twice.",
+     "g:start": {
+      "$": "317",
+      "type": "xsd:int"
+     },
+     "g:end": {
+      "$": "382",
+      "type": "xsd:int"
+     },
+     "prov:location": "char=317,382"
+    },
+    "g:claim-bbd3690e78389a6a": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The roof over the map cabinet was repaired in March, the first repair since the room was built.",
+     "g:sha256": "bbd3690e78389a6a16c68be4a0e5259b4c1c89a3b0218ecc1d9ced1b85764d41"
+    },
+    "g:result-q5": {
+     "g:verdict": "grounded_loose",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "g:tier": "skeleton",
+     "prov:type": {
+      "$": "g:Verdict",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:claim-378d8ec917297e78": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The reading room opened on 212 days this year ... Late fees fell to 38 crowns, and the fines box was emptied twice.",
+     "g:sha256": "378d8ec917297e784520a44f6513d89210a88ba3d55730686d74722af22f8c64"
+    },
+    "g:result-q6": {
+     "g:verdict": "stitched",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "prov:type": {
+      "$": "g:Verdict",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:claim-f16deb2d8dec2aa5": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The reading room opened on 221 days this year.",
+     "g:sha256": "f16deb2d8dec2aa58a12d20a5cad1a08440300c618713b508f7c12679d400e6a"
+    },
+    "g:result-q7": {
+     "g:verdict": "unlocated",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "prov:type": {
+      "$": "g:Verdict",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:claim-596f4162a52f315b": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "***",
+     "g:sha256": "596f4162a52f315b2ad0fa53fd30a2769d02a41ed7439123790966eee4ceb5cd"
+    },
+    "g:result-q8": {
+     "g:verdict": "degenerate",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "prov:type": {
+      "$": "g:Verdict",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    }
+   },
+   "activity": {
+    "g:run-e7f3cb264417247b-9554c9faeea937ee": {
+     "prov:type": {
+      "$": "g:Verification",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:endTime": "2026-11-27T17:15:36+00:00"
+    },
+    "g:extraction-q1": {
+     "prov:type": {
+      "$": "g:Extraction",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:extraction-q2": {
+     "prov:type": {
+      "$": "g:Extraction",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:extraction-q3": {
+     "prov:type": {
+      "$": "g:Extraction",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:extraction-q5": {
+     "prov:type": {
+      "$": "g:Extraction",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:extraction-q6": {
+     "prov:type": {
+      "$": "g:Extraction",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:extraction-q7": {
+     "prov:type": {
+      "$": "g:Extraction",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:extraction-q8": {
+     "prov:type": {
+      "$": "g:Extraction",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    }
+   },
+   "agent": {
+    "g:gtrex-1.4.9": {
+     "prov:type": {
+      "$": "prov:SoftwareAgent",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "g:version": "1.4.9",
+     "g:python": "3.12.14",
+     "g:unicode": "15.0.0"
+    },
+    "g:model-example-model-a": {
+     "prov:type": {
+      "$": "prov:SoftwareAgent",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:model-example-model-b": {
+     "prov:type": {
+      "$": "prov:SoftwareAgent",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    }
+   },
+   "used": {
+    "_:used-source-q1": {
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:entity": "g:source-bfc604e816605b16"
+    },
+    "_:used-claim-q1": {
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:entity": "g:claim-14ccfc16311f48fc"
+    },
+    "_:read-q1": {
+     "prov:activity": "g:extraction-q1",
+     "prov:entity": "g:source-bfc604e816605b16"
+    },
+    "_:used-source-q2": {
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:entity": "g:source-bfc604e816605b16"
+    },
+    "_:used-claim-q2": {
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:entity": "g:claim-50f7b34671a8ba2b"
+    },
+    "_:read-q2": {
+     "prov:activity": "g:extraction-q2",
+     "prov:entity": "g:source-bfc604e816605b16"
+    },
+    "_:used-source-q3": {
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:entity": "g:source-bfc604e816605b16"
+    },
+    "_:used-claim-q3": {
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:entity": "g:claim-4156d94c364c640a"
+    },
+    "_:read-q3": {
+     "prov:activity": "g:extraction-q3",
+     "prov:entity": "g:source-bfc604e816605b16"
+    },
+    "_:used-source-q4": {
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:entity": "g:source-bfc604e816605b16"
+    },
+    "_:used-claim-q4": {
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:entity": "g:claim-2f4868854c7b2ade"
+    },
+    "_:used-source-q5": {
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:entity": "g:source-bfc604e816605b16"
+    },
+    "_:used-claim-q5": {
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:entity": "g:claim-bbd3690e78389a6a"
+    },
+    "_:read-q5": {
+     "prov:activity": "g:extraction-q5",
+     "prov:entity": "g:source-bfc604e816605b16"
+    },
+    "_:used-source-q6": {
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:entity": "g:source-bfc604e816605b16"
+    },
+    "_:used-claim-q6": {
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:entity": "g:claim-378d8ec917297e78"
+    },
+    "_:read-q6": {
+     "prov:activity": "g:extraction-q6",
+     "prov:entity": "g:source-bfc604e816605b16"
+    },
+    "_:used-source-q7": {
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:entity": "g:source-bfc604e816605b16"
+    },
+    "_:used-claim-q7": {
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:entity": "g:claim-f16deb2d8dec2aa5"
+    },
+    "_:read-q7": {
+     "prov:activity": "g:extraction-q7",
+     "prov:entity": "g:source-bfc604e816605b16"
+    },
+    "_:used-source-q8": {
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:entity": "g:source-bfc604e816605b16"
+    },
+    "_:used-claim-q8": {
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:entity": "g:claim-596f4162a52f315b"
+    },
+    "_:read-q8": {
+     "prov:activity": "g:extraction-q8",
+     "prov:entity": "g:source-bfc604e816605b16"
+    }
+   },
+   "wasGeneratedBy": {
+    "_:quoted-q1": {
+     "prov:entity": "g:claim-14ccfc16311f48fc",
+     "prov:activity": "g:extraction-q1"
+    },
+    "_:certified-q1": {
+     "prov:entity": "g:span-q1",
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee"
+    },
+    "_:quoted-q2": {
+     "prov:entity": "g:claim-50f7b34671a8ba2b",
+     "prov:activity": "g:extraction-q2"
+    },
+    "_:certified-q2": {
+     "prov:entity": "g:span-q2",
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee"
+    },
+    "_:quoted-q3": {
+     "prov:entity": "g:claim-4156d94c364c640a",
+     "prov:activity": "g:extraction-q3"
+    },
+    "_:certified-q3": {
+     "prov:entity": "g:span-q3",
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee"
+    },
+    "_:certified-q4": {
+     "prov:entity": "g:span-q4",
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee"
+    },
+    "_:quoted-q5": {
+     "prov:entity": "g:claim-bbd3690e78389a6a",
+     "prov:activity": "g:extraction-q5"
+    },
+    "_:certified-q5": {
+     "prov:entity": "g:result-q5",
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee"
+    },
+    "_:quoted-q6": {
+     "prov:entity": "g:claim-378d8ec917297e78",
+     "prov:activity": "g:extraction-q6"
+    },
+    "_:certified-q6": {
+     "prov:entity": "g:result-q6",
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee"
+    },
+    "_:quoted-q7": {
+     "prov:entity": "g:claim-f16deb2d8dec2aa5",
+     "prov:activity": "g:extraction-q7"
+    },
+    "_:certified-q7": {
+     "prov:entity": "g:result-q7",
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee"
+    },
+    "_:quoted-q8": {
+     "prov:entity": "g:claim-596f4162a52f315b",
+     "prov:activity": "g:extraction-q8"
+    },
+    "_:certified-q8": {
+     "prov:entity": "g:result-q8",
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee"
+    }
+   },
+   "wasAssociatedWith": {
+    "_:assoc-run": {
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:agent": "g:gtrex-1.4.9",
+     "prov:plan": "g:policy-e7f3cb264417247b"
+    },
+    "_:assoc-q1": {
+     "prov:activity": "g:extraction-q1",
+     "prov:agent": "g:model-example-model-a"
+    },
+    "_:assoc-q2": {
+     "prov:activity": "g:extraction-q2",
+     "prov:agent": "g:model-example-model-a"
+    },
+    "_:assoc-q3": {
+     "prov:activity": "g:extraction-q3",
+     "prov:agent": "g:model-example-model-b"
+    },
+    "_:assoc-q5": {
+     "prov:activity": "g:extraction-q5",
+     "prov:agent": "g:model-example-model-b"
+    },
+    "_:assoc-q6": {
+     "prov:activity": "g:extraction-q6",
+     "prov:agent": "g:model-example-model-a"
+    },
+    "_:assoc-q7": {
+     "prov:activity": "g:extraction-q7",
+     "prov:agent": "g:model-example-model-b"
+    },
+    "_:assoc-q8": {
+     "prov:activity": "g:extraction-q8",
+     "prov:agent": "g:model-example-model-a"
+    }
+   },
+   "wasDerivedFrom": {
+    "_:quote-q1": {
+     "prov:generatedEntity": "g:span-q1",
+     "prov:usedEntity": "g:source-bfc604e816605b16",
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:type": {
+      "$": "prov:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "_:quote-q2": {
+     "prov:generatedEntity": "g:span-q2",
+     "prov:usedEntity": "g:source-bfc604e816605b16",
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:type": {
+      "$": "prov:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "_:quote-q3": {
+     "prov:generatedEntity": "g:span-q3",
+     "prov:usedEntity": "g:source-bfc604e816605b16",
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:type": {
+      "$": "prov:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "_:quote-q4": {
+     "prov:generatedEntity": "g:span-q4",
+     "prov:usedEntity": "g:source-bfc604e816605b16",
+     "prov:activity": "g:run-e7f3cb264417247b-9554c9faeea937ee",
+     "prov:type": {
+      "$": "prov:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    }
+   }
+  }
+ }
+}

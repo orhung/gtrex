@@ -1,0 +1,17 @@
+{
+  "n": 100,
+  "risk": {
+    "alpha": 0.05,
+    "delta": 0.05,
+    "empirical": {
+      "acceptance_rate": 0.0,
+      "conditional_false_acceptance": 0.0,
+      "marginal_false_acceptance": 0.0,
+      "p_value": 0.005921
+    },
+    "guarantee": "With probability >= 0.950 over the calibration draw, the probability that a claim is accepted and unfaithfully repaired is <= 0.050 -- provided the calibration examples are independent draws from the claims the threshold will be used on.",
+    "method": "learn_then_test_binomial",
+    "n": 100,
+    "threshold": 0.900000001
+  }
+}

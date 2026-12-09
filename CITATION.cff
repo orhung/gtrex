@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use gTrex, please cite the paper below."
+title: "gTrex: Grounded Text Reconciliation for Extraction"
+abstract: >-
+  gtrex checks whether a quotation extracted by a language model occurs in
+  its source document under an explicit, versioned and fingerprinted
+  verification policy. It reports offset-bound certificates and run
+  manifests, separates stitched (elided) quotations from contiguous matches,
+  audits exports for missing evidence, and offers a guarded repair step for
+  near misses. It checks containment; it does not certify that a quotation
+  supports an extracted field or claim.
+version: "1.4.9"
+date-released: "2026-12-06"
+license: MIT
+type: software
+repository-code: "https://github.com/orhung/gtrex"
+url: "https://groundedextraction.com"
+keywords:
+  - large language models
+  - information extraction
+  - grounding
+  - provenance
+  - reproducibility
+authors:
+  - family-names: "Gun"
+    given-names: "Orhun"
+    affiliation: "Tepper School of Business, Carnegie Mellon University"
+preferred-citation:
+  type: conference-paper
+  title: "gTrex: Making LLM Extractions Auditable. Compliance-Grade Provenance with Five Levels of Grounding and Guarded Repair"
+  authors:
+    - family-names: "Gun"
+      given-names: "A. Orhun"
+    - family-names: "Liang"
+      given-names: "Pierre Jinghong"
+  collection-title: "Proceedings of the IEEE International Conference on Big Data (BigData)"
+  conference:
+    name: "IEEE International Conference on Big Data (BigData)"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.09958"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.09958"
+      description: "arXiv preprint"

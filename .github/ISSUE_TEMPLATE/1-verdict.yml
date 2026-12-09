@@ -1,0 +1,59 @@
+name: A verdict looks wrong
+description: gtrex grounded a quotation it should not have, or did not ground one it should have.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use invented or public text only: do not paste private documents.
+  - type: textarea
+    id: versions
+    attributes:
+      label: Version, Unicode version and policy
+      description: |
+        Run `python -c "import gtrex, unicodedata; print(gtrex.__version__, unicodedata.unidata_version)"` and paste the output.
+        Add the policy you used: `DEFAULT`, `STRICT` or `PERMISSIVE`, or your `Policy(...)` call or policy file. A fingerprint alone does not let us rebuild a custom policy; add it if you have it.
+      placeholder: |
+        1.4.9 15.1.0
+        Policy: DEFAULT
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source text
+      description: The shortest source text that shows the problem.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: quotation
+    attributes:
+      label: Quotation
+      description: The quotation exactly as the model gave it.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: got
+    attributes:
+      label: Verdict, tier and offsets you got
+      placeholder: grounded at tier case, [33:80]
+    validations:
+      required: true
+  - type: input
+    id: span
+    attributes:
+      label: For a location check, the start and the exclusive end you gave
+      description: Leave empty unless you called `verify_at` or ran `gtrex verify --at-offsets`.
+      placeholder: "33, 80"
+    validations:
+      required: false
+  - type: input
+    id: expected
+    attributes:
+      label: What you expected
+      placeholder: unlocated
+    validations:
+      required: true

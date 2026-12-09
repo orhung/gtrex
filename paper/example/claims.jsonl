@@ -1,0 +1,8 @@
+{"id": "q1", "model": "example-model-a", "claim": "The reading room opened on 212 days this year.", "source_path": "source.txt"}
+{"id": "q2", "model": "example-model-a", "claim": "Members borrowed 4,860 books, and the mobile shelf visited nine villages.", "source_path": "source.txt"}
+{"id": "q3", "model": "example-model-b", "claim": "The committee \"does not plan\" to close the room on Saturdays.", "source_path": "source.txt"}
+{"id": "q4", "claim": "late fees fell to 38 crowns, and the fines box was emptied twice.", "source_path": "source.txt"}
+{"id": "q5", "model": "example-model-b", "claim": "The roof over the map cabinet was repaired in March, the first repair since the room was built.", "source_path": "source.txt"}
+{"id": "q6", "model": "example-model-a", "claim": "The reading room opened on 212 days this year ... Late fees fell to 38 crowns, and the fines box was emptied twice.", "source_path": "source.txt"}
+{"id": "q7", "model": "example-model-b", "claim": "The reading room opened on 221 days this year.", "source_path": "source.txt"}
+{"id": "q8", "model": "example-model-a", "claim": "***", "source_path": "source.txt"}

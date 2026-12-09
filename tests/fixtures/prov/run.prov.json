@@ -1,0 +1,748 @@
+{
+ "prefix": {
+  "g": "https://pypi.org/project/gtrex/prov#"
+ },
+ "entity": {
+  "g:manifest-e7f3cb264417247b-3bc2abbc75a1b7cf": {
+   "prov:type": {
+    "$": "prov:Bundle",
+    "type": "prov:QUALIFIED_NAME"
+   },
+   "g:schema": "gtrex/manifest/1"
+  }
+ },
+ "bundle": {
+  "g:manifest-e7f3cb264417247b-3bc2abbc75a1b7cf": {
+   "entity": {
+    "g:policy-e7f3cb264417247b": {
+     "prov:type": {
+      "$": "prov:Plan",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "g:fingerprint": "e7f3cb264417247b",
+     "g:acceptThrough": "case",
+     "g:verifierRevision": {
+      "$": "7",
+      "type": "xsd:int"
+     }
+    },
+    "g:source-e9e9db40d409909b": {
+     "prov:type": {
+      "$": "g:SourceText",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "g:sha256": "e9e9db40d409909b854318b502822221c95a6bc242aec38f1b3a41d13505ce04"
+    },
+    "g:claim-b1d3847981f8d60c": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The lamp was cleaned on the first day of the month.",
+     "g:sha256": "b1d3847981f8d60cf4e38d4ad91fbdb5a03b9e4543921c3578a92ea554792ea7"
+    },
+    "g:span-r01": {
+     "g:verdict": "grounded",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "g:tier": "exact",
+     "prov:type": {
+      "$": "g:CertifiedSpan",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The lamp was cleaned on the first day of the month.",
+     "g:start": {
+      "$": "46",
+      "type": "xsd:int"
+     },
+     "g:end": {
+      "$": "97",
+      "type": "xsd:int"
+     },
+     "prov:location": "char=46,97"
+    },
+    "g:claim-467d2a335bcc9b30": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The keeper replaced the worn gasket before the evening watch.",
+     "g:sha256": "467d2a335bcc9b30d8eb8efa076f66f83805c327814dabeee9a010e95b1f45a7"
+    },
+    "g:span-r02": {
+     "g:verdict": "grounded",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "g:tier": "exact",
+     "prov:type": {
+      "$": "g:CertifiedSpan",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The keeper replaced the worn gasket before the evening watch.",
+     "g:start": {
+      "$": "215",
+      "type": "xsd:int"
+     },
+     "g:end": {
+      "$": "276",
+      "type": "xsd:int"
+     },
+     "prov:location": "char=215,276"
+    },
+    "g:claim-7cb8ac42de5938b7": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The lamp was cleaned on the first day of the month. The keeper replaced the worn gasket before the evening watch.",
+     "g:sha256": "7cb8ac42de5938b7ac5b3a3e2348205b626b82ae8f8cf70492f4b5db4855f6df"
+    },
+    "g:span-r03": {
+     "g:verdict": "grounded",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "g:tier": "whitespace",
+     "prov:type": {
+      "$": "g:CertifiedSpan",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The lamp was cleaned on the first day of the month. The keeper replaced the\nworn gasket before the evening watch.",
+     "g:start": {
+      "$": "46",
+      "type": "xsd:int"
+     },
+     "g:end": {
+      "$": "159",
+      "type": "xsd:int"
+     },
+     "prov:location": "char=46,159"
+    },
+    "g:claim-51fa0d53def13469": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The lens \"did not crack\" under the frost.",
+     "g:sha256": "51fa0d53def13469691219de5501766f4498850103e172c9857c6293e5ae59e9"
+    },
+    "g:span-r04": {
+     "g:verdict": "grounded",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "g:tier": "typography",
+     "prov:type": {
+      "$": "g:CertifiedSpan",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The lens “did not crack” under the frost.",
+     "g:start": {
+      "$": "343",
+      "type": "xsd:int"
+     },
+     "g:end": {
+      "$": "384",
+      "type": "xsd:int"
+     },
+     "prov:location": "char=343,384"
+    },
+    "g:claim-fc1b8fb9a2176c36": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "the fog signal sounded for 14 hours during the storm.",
+     "g:sha256": "fc1b8fb9a2176c36ddb163283d1d66b2844a816c37c3a15394b9fb31aaafe303"
+    },
+    "g:span-r05": {
+     "g:verdict": "grounded",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "g:tier": "case",
+     "prov:type": {
+      "$": "g:CertifiedSpan",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The fog signal sounded for 14 hours during the storm.",
+     "g:start": {
+      "$": "160",
+      "type": "xsd:int"
+     },
+     "g:end": {
+      "$": "213",
+      "type": "xsd:int"
+     },
+     "prov:location": "char=160,213"
+    },
+    "g:claim-87de807f85f521ca": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "Fuel use fell to 3.5 litres per night, the lowest of the season.",
+     "g:sha256": "87de807f85f521ca787ed35f44a058d51cd54a2a4d329e616b93c9de061b3c53"
+    },
+    "g:result-r06": {
+     "g:verdict": "grounded_loose",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "g:tier": "skeleton",
+     "prov:type": {
+      "$": "g:Verdict",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:claim-b08047f766ead251": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The lamp was cleaned on the first day of the month ... The fog signal sounded for 14 hours during the storm.",
+     "g:sha256": "b08047f766ead25148cdbf3d02e960882b0415503c8db8d3f139f4f9c9d41581"
+    },
+    "g:result-r07": {
+     "g:verdict": "stitched",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "prov:type": {
+      "$": "g:Verdict",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:claim-fbe032fd3935de67": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "The fog signal sounded for 41 hours during the storm.",
+     "g:sha256": "fbe032fd3935de67b839fc5a8f8bc511a91f79f26b09553dc9ac5b624283c544"
+    },
+    "g:result-r08": {
+     "g:verdict": "unlocated",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "prov:type": {
+      "$": "g:Verdict",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:claim-45434a67314ff216": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "— —",
+     "g:sha256": "45434a67314ff2166f701cbc61fcbaea150619a0bc7b78c09f1cc0c390eee939"
+    },
+    "g:result-r09": {
+     "g:verdict": "degenerate",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "prov:type": {
+      "$": "g:Verdict",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:source-2dea4728fdb23dd0": {
+     "prov:type": {
+      "$": "g:SourceText",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "g:sha256": "2dea4728fdb23dd005350da1bf00d725e66d708ec9f6d7b1da82b729bf4c9800"
+    },
+    "g:claim-5fea58852fc3dbfb": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "Pickers gathered 480 crates of pears in the second week.",
+     "g:sha256": "5fea58852fc3dbfb4c1e9191edabc56a43390eb4d39953ba1e849e0dbede7c20"
+    },
+    "g:span-10": {
+     "g:verdict": "grounded",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "g:tier": "exact",
+     "prov:type": {
+      "$": "g:CertifiedSpan",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "Pickers gathered 480 crates of pears in the second week.",
+     "g:start": {
+      "$": "37",
+      "type": "xsd:int"
+     },
+     "g:end": {
+      "$": "93",
+      "type": "xsd:int"
+     },
+     "prov:location": "char=37,93"
+    },
+    "g:claim-808aa363e562a898": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "Rain delayed the apple harvest by three days ... and the cider press was sold before the first frost of the winter.",
+     "g:sha256": "808aa363e562a8987005a043c19b2502d979fb8a97f483050abfe3aaf5d1859f"
+    },
+    "g:result-r11": {
+     "g:verdict": "unlocated",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "prov:type": {
+      "$": "g:Verdict",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:claim-ca95292c72b0d251": {
+     "prov:type": {
+      "$": "g:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "the cider press stood idle until the roof was mended.",
+     "g:sha256": "ca95292c72b0d2514d0cda0fcca1ffb029626f2d0e7242238380000d1480263a"
+    },
+    "g:span-12": {
+     "g:verdict": "grounded",
+     "g:policyFingerprint": "e7f3cb264417247b",
+     "g:tier": "exact",
+     "prov:type": {
+      "$": "g:CertifiedSpan",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:value": "the cider press stood idle until the roof was mended.",
+     "g:start": {
+      "$": "144",
+      "type": "xsd:int"
+     },
+     "g:end": {
+      "$": "197",
+      "type": "xsd:int"
+     },
+     "prov:location": "char=144,197"
+    }
+   },
+   "activity": {
+    "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf": {
+     "prov:type": {
+      "$": "g:Verification",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "prov:endTime": "2026-11-27T15:09:48+00:00"
+    },
+    "g:extraction-r01": {
+     "prov:type": {
+      "$": "g:Extraction",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:extraction-r02": {
+     "prov:type": {
+      "$": "g:Extraction",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:extraction-r03": {
+     "prov:type": {
+      "$": "g:Extraction",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:extraction-r04": {
+     "prov:type": {
+      "$": "g:Extraction",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:extraction-r06": {
+     "prov:type": {
+      "$": "g:Extraction",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:extraction-r07": {
+     "prov:type": {
+      "$": "g:Extraction",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:extraction-r08": {
+     "prov:type": {
+      "$": "g:Extraction",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:extraction-r09": {
+     "prov:type": {
+      "$": "g:Extraction",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:extraction-r11": {
+     "prov:type": {
+      "$": "g:Extraction",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:extraction-12": {
+     "prov:type": {
+      "$": "g:Extraction",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    }
+   },
+   "agent": {
+    "g:gtrex-1.1.0": {
+     "prov:type": {
+      "$": "prov:SoftwareAgent",
+      "type": "prov:QUALIFIED_NAME"
+     },
+     "g:version": "1.1.0",
+     "g:python": "3.14.6",
+     "g:unicode": "16.0.0"
+    },
+    "g:model-model-a": {
+     "prov:type": {
+      "$": "prov:SoftwareAgent",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "g:model-model-b": {
+     "prov:type": {
+      "$": "prov:SoftwareAgent",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    }
+   },
+   "used": {
+    "_:used-source-r01": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:source-e9e9db40d409909b"
+    },
+    "_:used-claim-r01": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:claim-b1d3847981f8d60c"
+    },
+    "_:read-r01": {
+     "prov:activity": "g:extraction-r01",
+     "prov:entity": "g:source-e9e9db40d409909b"
+    },
+    "_:used-source-r02": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:source-e9e9db40d409909b"
+    },
+    "_:used-claim-r02": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:claim-467d2a335bcc9b30"
+    },
+    "_:read-r02": {
+     "prov:activity": "g:extraction-r02",
+     "prov:entity": "g:source-e9e9db40d409909b"
+    },
+    "_:used-source-r03": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:source-e9e9db40d409909b"
+    },
+    "_:used-claim-r03": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:claim-7cb8ac42de5938b7"
+    },
+    "_:read-r03": {
+     "prov:activity": "g:extraction-r03",
+     "prov:entity": "g:source-e9e9db40d409909b"
+    },
+    "_:used-source-r04": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:source-e9e9db40d409909b"
+    },
+    "_:used-claim-r04": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:claim-51fa0d53def13469"
+    },
+    "_:read-r04": {
+     "prov:activity": "g:extraction-r04",
+     "prov:entity": "g:source-e9e9db40d409909b"
+    },
+    "_:used-source-r05": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:source-e9e9db40d409909b"
+    },
+    "_:used-claim-r05": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:claim-fc1b8fb9a2176c36"
+    },
+    "_:used-source-r06": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:source-e9e9db40d409909b"
+    },
+    "_:used-claim-r06": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:claim-87de807f85f521ca"
+    },
+    "_:read-r06": {
+     "prov:activity": "g:extraction-r06",
+     "prov:entity": "g:source-e9e9db40d409909b"
+    },
+    "_:used-source-r07": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:source-e9e9db40d409909b"
+    },
+    "_:used-claim-r07": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:claim-b08047f766ead251"
+    },
+    "_:read-r07": {
+     "prov:activity": "g:extraction-r07",
+     "prov:entity": "g:source-e9e9db40d409909b"
+    },
+    "_:used-source-r08": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:source-e9e9db40d409909b"
+    },
+    "_:used-claim-r08": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:claim-fbe032fd3935de67"
+    },
+    "_:read-r08": {
+     "prov:activity": "g:extraction-r08",
+     "prov:entity": "g:source-e9e9db40d409909b"
+    },
+    "_:used-source-r09": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:source-e9e9db40d409909b"
+    },
+    "_:used-claim-r09": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:claim-45434a67314ff216"
+    },
+    "_:read-r09": {
+     "prov:activity": "g:extraction-r09",
+     "prov:entity": "g:source-e9e9db40d409909b"
+    },
+    "_:used-source-10": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:source-2dea4728fdb23dd0"
+    },
+    "_:used-claim-10": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:claim-5fea58852fc3dbfb"
+    },
+    "_:used-source-r11": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:source-2dea4728fdb23dd0"
+    },
+    "_:used-claim-r11": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:claim-808aa363e562a898"
+    },
+    "_:read-r11": {
+     "prov:activity": "g:extraction-r11",
+     "prov:entity": "g:source-2dea4728fdb23dd0"
+    },
+    "_:used-source-12": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:source-2dea4728fdb23dd0"
+    },
+    "_:used-claim-12": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:entity": "g:claim-ca95292c72b0d251"
+    },
+    "_:read-12": {
+     "prov:activity": "g:extraction-12",
+     "prov:entity": "g:source-2dea4728fdb23dd0"
+    }
+   },
+   "wasGeneratedBy": {
+    "_:quoted-r01": {
+     "prov:entity": "g:claim-b1d3847981f8d60c",
+     "prov:activity": "g:extraction-r01"
+    },
+    "_:certified-r01": {
+     "prov:entity": "g:span-r01",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf"
+    },
+    "_:quoted-r02": {
+     "prov:entity": "g:claim-467d2a335bcc9b30",
+     "prov:activity": "g:extraction-r02"
+    },
+    "_:certified-r02": {
+     "prov:entity": "g:span-r02",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf"
+    },
+    "_:quoted-r03": {
+     "prov:entity": "g:claim-7cb8ac42de5938b7",
+     "prov:activity": "g:extraction-r03"
+    },
+    "_:certified-r03": {
+     "prov:entity": "g:span-r03",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf"
+    },
+    "_:quoted-r04": {
+     "prov:entity": "g:claim-51fa0d53def13469",
+     "prov:activity": "g:extraction-r04"
+    },
+    "_:certified-r04": {
+     "prov:entity": "g:span-r04",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf"
+    },
+    "_:certified-r05": {
+     "prov:entity": "g:span-r05",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf"
+    },
+    "_:quoted-r06": {
+     "prov:entity": "g:claim-87de807f85f521ca",
+     "prov:activity": "g:extraction-r06"
+    },
+    "_:certified-r06": {
+     "prov:entity": "g:result-r06",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf"
+    },
+    "_:quoted-r07": {
+     "prov:entity": "g:claim-b08047f766ead251",
+     "prov:activity": "g:extraction-r07"
+    },
+    "_:certified-r07": {
+     "prov:entity": "g:result-r07",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf"
+    },
+    "_:quoted-r08": {
+     "prov:entity": "g:claim-fbe032fd3935de67",
+     "prov:activity": "g:extraction-r08"
+    },
+    "_:certified-r08": {
+     "prov:entity": "g:result-r08",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf"
+    },
+    "_:quoted-r09": {
+     "prov:entity": "g:claim-45434a67314ff216",
+     "prov:activity": "g:extraction-r09"
+    },
+    "_:certified-r09": {
+     "prov:entity": "g:result-r09",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf"
+    },
+    "_:certified-10": {
+     "prov:entity": "g:span-10",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf"
+    },
+    "_:quoted-r11": {
+     "prov:entity": "g:claim-808aa363e562a898",
+     "prov:activity": "g:extraction-r11"
+    },
+    "_:certified-r11": {
+     "prov:entity": "g:result-r11",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf"
+    },
+    "_:quoted-12": {
+     "prov:entity": "g:claim-ca95292c72b0d251",
+     "prov:activity": "g:extraction-12"
+    },
+    "_:certified-12": {
+     "prov:entity": "g:span-12",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf"
+    }
+   },
+   "wasAssociatedWith": {
+    "_:assoc-run": {
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:agent": "g:gtrex-1.1.0",
+     "prov:plan": "g:policy-e7f3cb264417247b"
+    },
+    "_:assoc-r01": {
+     "prov:activity": "g:extraction-r01",
+     "prov:agent": "g:model-model-a"
+    },
+    "_:assoc-r02": {
+     "prov:activity": "g:extraction-r02",
+     "prov:agent": "g:model-model-a"
+    },
+    "_:assoc-r03": {
+     "prov:activity": "g:extraction-r03",
+     "prov:agent": "g:model-model-b"
+    },
+    "_:assoc-r04": {
+     "prov:activity": "g:extraction-r04",
+     "prov:agent": "g:model-model-b"
+    },
+    "_:assoc-r06": {
+     "prov:activity": "g:extraction-r06",
+     "prov:agent": "g:model-model-a"
+    },
+    "_:assoc-r07": {
+     "prov:activity": "g:extraction-r07",
+     "prov:agent": "g:model-model-b"
+    },
+    "_:assoc-r08": {
+     "prov:activity": "g:extraction-r08",
+     "prov:agent": "g:model-model-a"
+    },
+    "_:assoc-r09": {
+     "prov:activity": "g:extraction-r09",
+     "prov:agent": "g:model-model-b"
+    },
+    "_:assoc-r11": {
+     "prov:activity": "g:extraction-r11",
+     "prov:agent": "g:model-model-b"
+    },
+    "_:assoc-12": {
+     "prov:activity": "g:extraction-12",
+     "prov:agent": "g:model-model-a"
+    }
+   },
+   "wasDerivedFrom": {
+    "_:quote-r01": {
+     "prov:generatedEntity": "g:span-r01",
+     "prov:usedEntity": "g:source-e9e9db40d409909b",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:type": {
+      "$": "prov:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "_:quote-r02": {
+     "prov:generatedEntity": "g:span-r02",
+     "prov:usedEntity": "g:source-e9e9db40d409909b",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:type": {
+      "$": "prov:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "_:quote-r03": {
+     "prov:generatedEntity": "g:span-r03",
+     "prov:usedEntity": "g:source-e9e9db40d409909b",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:type": {
+      "$": "prov:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "_:quote-r04": {
+     "prov:generatedEntity": "g:span-r04",
+     "prov:usedEntity": "g:source-e9e9db40d409909b",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:type": {
+      "$": "prov:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "_:quote-r05": {
+     "prov:generatedEntity": "g:span-r05",
+     "prov:usedEntity": "g:source-e9e9db40d409909b",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:type": {
+      "$": "prov:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "_:quote-10": {
+     "prov:generatedEntity": "g:span-10",
+     "prov:usedEntity": "g:source-2dea4728fdb23dd0",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:type": {
+      "$": "prov:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    },
+    "_:quote-12": {
+     "prov:generatedEntity": "g:span-12",
+     "prov:usedEntity": "g:source-2dea4728fdb23dd0",
+     "prov:activity": "g:run-e7f3cb264417247b-3bc2abbc75a1b7cf",
+     "prov:type": {
+      "$": "prov:Quotation",
+      "type": "prov:QUALIFIED_NAME"
+     }
+    }
+   }
+  }
+ }
+}

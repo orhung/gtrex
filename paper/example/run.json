@@ -1,0 +1,246 @@
+{
+  "generated_utc": "2026-11-27T17:15:36+00:00",
+  "inputs": {
+    "claims": 8,
+    "documents": 1,
+    "input": "claims.jsonl"
+  },
+  "policy": {
+    "accept_through": "case",
+    "alignment": {
+      "case_sensitive": false,
+      "coverage_weight": 0.65,
+      "gap_extend": -0.5,
+      "gap_open": -2.0,
+      "match_score": 2.0,
+      "max_regions": 24,
+      "mismatch_score": -1.0,
+      "region_pad_tokens": 12,
+      "seed_ngram": 3
+    },
+    "allow_unsound": false,
+    "ellipsis_policy": "fragments",
+    "ladder": [
+      {
+        "name": "exact",
+        "rationale": "Character identity after separating declared layout markers. The only tier that needs no argument.",
+        "sound": true,
+        "steps": []
+      },
+      {
+        "name": "whitespace",
+        "rationale": "Whitespace runs collapse to one space. Assumes line breaks and indentation are layout, not content, as in text parsed out of HTML.",
+        "sound": true,
+        "steps": [
+          {
+            "op": "collapse_whitespace",
+            "params": {},
+            "version": 1
+          }
+        ]
+      },
+      {
+        "name": "typography",
+        "rationale": "Entities resolved; curly quotes, dashes, minus signs and non-breaking spaces folded to ASCII; soft hyphens dropped; Unicode compatibility forms folded, except superscripts, subscripts, and composite numeric forms such as fractions touching a digit. Assumes these differences are presentation; a domain that distinguishes a dash from a minus sign should not accept this tier.",
+        "sound": true,
+        "steps": [
+          {
+            "op": "unescape_entities",
+            "params": {},
+            "version": 1
+          },
+          {
+            "op": "map_typography",
+            "params": {},
+            "version": 1
+          },
+          {
+            "op": "fold_hyphen_variants",
+            "params": {},
+            "version": 1
+          },
+          {
+            "op": "nfkc",
+            "params": {},
+            "version": 2
+          },
+          {
+            "op": "collapse_whitespace",
+            "params": {},
+            "version": 1
+          }
+        ]
+      },
+      {
+        "name": "case",
+        "rationale": "Case-insensitive. Assumes letter case carries no meaning, which fails for units (mW and MW), tickers and defined terms; use the strict ladder where it does.",
+        "sound": true,
+        "steps": [
+          {
+            "op": "casefold",
+            "params": {},
+            "version": 1
+          }
+        ]
+      },
+      {
+        "name": "skeleton",
+        "rationale": "UNSOUND. Deleting punctuation makes '($10.0 million)' and '$100 million' identical, so sign, scale and parenthetical negation all collapse. Diagnostic only.",
+        "sound": false,
+        "steps": [
+          {
+            "op": "alphanumeric_skeleton",
+            "params": {},
+            "version": 1
+          }
+        ]
+      }
+    ],
+    "ladder_name": "default",
+    "marker_pattern": null,
+    "match_boundaries": true,
+    "max_source_expansion": 1.5,
+    "min_fragment_tokens": 8,
+    "min_repair_coverage": 0.7,
+    "numeric_guard": true,
+    "polarity_guard": true,
+    "polarity_tokens": [
+      "ability",
+      "absent",
+      "anticipate",
+      "anticipates",
+      "believe",
+      "believes",
+      "cannot",
+      "cease",
+      "ceased",
+      "could",
+      "decline",
+      "declined",
+      "decrease",
+      "decreased",
+      "except",
+      "expect",
+      "expects",
+      "fail",
+      "failed",
+      "fails",
+      "guarantee",
+      "guarantees",
+      "higher",
+      "inability",
+      "increase",
+      "increased",
+      "insufficient",
+      "lack",
+      "lacks",
+      "less",
+      "likely",
+      "lower",
+      "maximum",
+      "may",
+      "might",
+      "minimum",
+      "more",
+      "must",
+      "neither",
+      "never",
+      "no",
+      "none",
+      "nor",
+      "not",
+      "nothing",
+      "possible",
+      "shall",
+      "should",
+      "sufficient",
+      "unable",
+      "unless",
+      "unlikely",
+      "will",
+      "without",
+      "would"
+    ],
+    "repair_mode": "substitute",
+    "repair_threshold": null,
+    "require_contiguous": true,
+    "salvage_policy": "off",
+    "schema": "gtrex/policy/2",
+    "upstream": {},
+    "verifier_revision": 7
+  },
+  "policy_fingerprint": "e7f3cb264417247b",
+  "policy_identities": {
+    "fingerprint": "e7f3cb264417247b",
+    "pre_threshold_fingerprint": "c622806a0817ea2e",
+    "scorer_fingerprint": "98b2adfacc57e229",
+    "scorer_revision": 4,
+    "verifier_revision": 7
+  },
+  "profile": {
+    "accepted": 4,
+    "accepted_rate": 0.5,
+    "by_tier": {
+      "case": 1,
+      "degenerate": 1,
+      "exact": 1,
+      "skeleton": 1,
+      "stitched": 1,
+      "typography": 1,
+      "unlocated": 1,
+      "whitespace": 1
+    },
+    "cumulative": [
+      {
+        "at_tier": 1,
+        "cumulative": 1,
+        "share": 0.125,
+        "tier": "exact"
+      },
+      {
+        "at_tier": 1,
+        "cumulative": 2,
+        "share": 0.25,
+        "tier": "whitespace"
+      },
+      {
+        "at_tier": 1,
+        "cumulative": 3,
+        "share": 0.375,
+        "tier": "typography"
+      },
+      {
+        "at_tier": 1,
+        "cumulative": 4,
+        "share": 0.5,
+        "tier": "case"
+      },
+      {
+        "at_tier": 1,
+        "cumulative": 5,
+        "share": 0.625,
+        "tier": "skeleton"
+      }
+    ],
+    "degenerate": 1,
+    "policy_fingerprint": "e7f3cb264417247b",
+    "stitched": 1,
+    "total": 8,
+    "unlocated": 1
+  },
+  "rates": {
+    "accept_through": "case",
+    "contiguous_rate_through_accept_tier": 0.5,
+    "exact_floor": 0.125,
+    "policy_accepted_rate": 0.5
+  },
+  "schema": "gtrex/manifest/1",
+  "tool": {
+    "name": "gtrex",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14",
+    "unicode_version": "15.0.0",
+    "verifier_revision": 7,
+    "version": "1.4.9"
+  }
+}

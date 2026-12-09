@@ -1,0 +1,107 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gtrex"
+dynamic = ["version"]
+description = "Grounded text extraction you can check: verifiable quotation grounding for LLM extraction pipelines, with declarative normalization ladders, repair-and-reject cascades, and acceptance thresholds you can calibrate from labelled repairs."
+readme = "README.md"
+authors = [
+    { name = "Orhun Gun" },
+]
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = [
+    "llm", "information-extraction", "grounded-extraction", "grounding", "provenance",
+    "reproducibility", "hallucination", "conformal-prediction", "attribution",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Text Processing :: Linguistic",
+    "Typing :: Typed",
+]
+# No runtime dependencies, deliberately. A verification tool whose own results
+# drift when a transitive dependency changes is not a verification tool.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "ruff>=0.4"]
+# For the tests of this repository only: `prov` is the reference library that
+# the round-trip test of paper/prov_export.py reads its export with.  The
+# package itself never imports it.
+test = ["pytest>=7.0", "prov>=2.0"]
+
+[project.scripts]
+gtrex = "gtrex.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/orhung/gtrex"
+Source = "https://github.com/orhung/gtrex"
+Changelog = "https://github.com/orhung/gtrex/blob/main/CHANGELOG.md"
+Issues = "https://github.com/orhung/gtrex/issues"
+
+[tool.hatch.version]
+path = "src/gtrex/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gtrex"]
+
+# Keep the PyPI source archive focused on installation and first use.
+# The tests, the tools, the paper notes and the detailed documentation stay
+# in the repository.
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src",
+    "/examples/quickstart.py",
+    "/README.md",
+    "/LICENSE",
+    "/CHANGELOG.md",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 96
+target-version = "py310"
+
+[tool.ruff.lint]
+select = [
+    "E", "F", "W",   # pycodestyle + pyflakes
+    "I",             # import order
+    "B",             # bugbear
+    "PLE",           # pylint errors -- includes invisible-character checks
+    "RUF",
+]
+ignore = [
+    # `def verify(claim, source, policy=Policy())` -- Policy is a frozen
+    # dataclass, so the shared default is immutable and the ergonomics are
+    # worth more than the lint.
+    "B008",
+    # The codebase uses str.format() consistently rather than f-strings.
+    "UP032",
+    # __all__ is grouped by subsystem with comments; sorting loses the map.
+    "RUF022",
+]
+
+[tool.ruff.lint.per-file-ignores]
+# Examples vendor a parser and prepend sys.path before importing.
+"examples/*" = ["E402", "RUF012", "RUF001", "E501"]
+# Curly quotes and ellipses in test fixtures are the data under test.
+"tests/*" = ["E501", "RUF001"]
+# The independent release-contract suite is kept exactly as it was supplied.
+"tests/test_release_contracts.py" = ["E501", "RUF001", "I001"]

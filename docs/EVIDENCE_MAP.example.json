@@ -1,0 +1,18 @@
+{
+  "Q1_ending_balance": "Q1_ending_balance_evidence",
+  "Q2_amount_affecting_rate": "Q2_amount_affecting_rate_evidence",
+  "Q3_beginning_balance": "Q3_rollforward_evidence",
+  "Q3_additions_prior_periods": "Q3_rollforward_evidence",
+  "Q3_reductions_prior_periods": "Q3_rollforward_evidence",
+  "Q3_additions_current_period": "Q3_rollforward_evidence",
+  "Q3_reductions_settlements": "Q3_rollforward_evidence",
+  "Q3_reductions_expirations": "Q3_rollforward_evidence",
+  "Q3_currency_translation": "Q3_rollforward_evidence",
+  "Q3_ending_balance": "Q3_rollforward_evidence",
+  "Q3_other_movements": "Q3_rollforward_evidence",
+  "Q4_accrued_balance": "Q4_accruals_evidence",
+  "Q4_recognized_in_period": "Q4_accruals_evidence",
+  "Q5_open_years_federal": "Q5_open_years_evidence",
+  "Q5_open_years_state": "Q5_open_years_evidence",
+  "Q5_open_years_foreign": "Q5_open_years_evidence"
+}

@@ -1,0 +1,143 @@
+{
+  "accept_through": "case",
+  "alignment": {
+    "case_sensitive": false,
+    "coverage_weight": 0.65,
+    "gap_extend": -0.5,
+    "gap_open": -2.0,
+    "match_score": 2.0,
+    "max_regions": 24,
+    "mismatch_score": -1.0,
+    "region_pad_tokens": 12,
+    "seed_ngram": 3
+  },
+  "allow_unsound": false,
+  "ellipsis_policy": "fragments",
+  "fingerprint": "184aadf858a0dc27",
+  "ladder": [
+    {
+      "name": "exact",
+      "rationale": "Character identity after removing declared layout markers. The only tier that needs no argument.",
+      "sound": true,
+      "steps": []
+    },
+    {
+      "name": "whitespace",
+      "rationale": "Whitespace runs collapse to one space. Assumes line breaks and indentation are layout, not content, as in text parsed out of HTML.",
+      "sound": true,
+      "steps": [
+        {
+          "op": "collapse_whitespace",
+          "params": {},
+          "version": 1
+        }
+      ]
+    },
+    {
+      "name": "typography",
+      "rationale": "Entities resolved; curly quotes, dashes, minus signs and non-breaking spaces folded to ASCII; soft hyphens dropped; Unicode compatibility forms folded, except superscripts, subscripts, and composite numeric forms such as fractions touching a digit. Assumes these differences are presentation; a domain that distinguishes a dash from a minus sign should not accept this tier.",
+      "sound": true,
+      "steps": [
+        {
+          "op": "unescape_entities",
+          "params": {},
+          "version": 1
+        },
+        {
+          "op": "map_typography",
+          "params": {},
+          "version": 1
+        },
+        {
+          "op": "nfkc",
+          "params": {},
+          "version": 2
+        },
+        {
+          "op": "collapse_whitespace",
+          "params": {},
+          "version": 1
+        }
+      ]
+    },
+    {
+      "name": "case",
+      "rationale": "Case-insensitive. Assumes letter case carries no meaning, which fails for units (mW and MW), tickers and defined terms; use the strict ladder where it does.",
+      "sound": true,
+      "steps": [
+        {
+          "op": "casefold",
+          "params": {},
+          "version": 1
+        }
+      ]
+    },
+    {
+      "name": "skeleton",
+      "rationale": "UNSOUND. Deleting punctuation makes '($10.0 million)' and '$100 million' identical, so sign, scale and parenthetical negation all collapse. Diagnostic only.",
+      "sound": false,
+      "steps": [
+        {
+          "op": "alphanumeric_skeleton",
+          "params": {},
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "ladder_name": "default",
+  "marker_pattern": null,
+  "min_fragment_tokens": 8,
+  "numeric_guard": true,
+  "polarity_guard": true,
+  "polarity_tokens": [
+    "absent",
+    "anticipate",
+    "anticipates",
+    "believe",
+    "believes",
+    "cannot",
+    "cease",
+    "ceased",
+    "could",
+    "decline",
+    "declined",
+    "except",
+    "expect",
+    "expects",
+    "fail",
+    "failed",
+    "fails",
+    "guarantee",
+    "guarantees",
+    "lack",
+    "lacks",
+    "likely",
+    "may",
+    "might",
+    "must",
+    "neither",
+    "never",
+    "no",
+    "none",
+    "nor",
+    "not",
+    "nothing",
+    "possible",
+    "shall",
+    "should",
+    "unable",
+    "unless",
+    "unlikely",
+    "will",
+    "without",
+    "would"
+  ],
+  "repair_mode": "substitute",
+  "repair_threshold": 0.65,
+  "require_contiguous": true,
+  "salvage_policy": "off",
+  "schema": "gtrex/policy/2",
+  "upstream": {},
+  "verifier_revision": 3
+}

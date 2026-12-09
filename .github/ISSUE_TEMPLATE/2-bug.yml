@@ -1,0 +1,27 @@
+name: Something else is broken
+description: A crash, a wrong command line result, an install problem or a mistake in the documents.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use invented or public text only: do not paste private documents, and remove private text from logs.
+  - type: input
+    id: version
+    attributes:
+      label: gtrex version, Python version and operating system (if known)
+      placeholder: gtrex 1.4.9, Python 3.12, Ubuntu 24.04
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you tried
+      description: The command or the shortest Python code that shows the problem, with invented text. For a mistake in the documents, give the page and section.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true

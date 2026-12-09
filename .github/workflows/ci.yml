@@ -1,0 +1,74 @@
+name: ci
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python-version: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: pytest
+      - run: ruff check src tests examples tools paper/prov_export.py skills/gtrex/scripts
+      # The tool must run with nothing installed but the standard library.
+      - name: verify zero runtime dependencies
+        run: |
+          pip uninstall -y pytest ruff
+          python -c "import gtrex; print(gtrex.__version__)"
+
+  # One build of the release, checked the way the release gate checks it:
+  # metadata, hygiene, a clean install, and the PROV round trip.  Nothing in
+  # this job uploads or publishes.
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: build the wheel and the sdist
+        run: |
+          python -m pip install build twine
+          python -m build
+      - name: check the metadata
+        run: twine check --strict dist/*
+      # Checks for user-profile paths and the archive member lists.
+      - name: hygiene gate on the tree and both archives
+        run: python tools/check_release.py --tree . --archives dist/*
+      - name: install the wheel into an environment that holds nothing else
+        run: |
+          wheel="$(ls "$GITHUB_WORKSPACE"/dist/gtrex-*.whl)"
+          cd "$RUNNER_TEMP"
+          python -m venv --without-pip clean
+          python -m pip --python clean/bin/python install --no-index --no-deps "$wheel"
+          clean/bin/python -c "import importlib.metadata as m; names = sorted(d.metadata['Name'] for d in m.distributions()); assert names == ['gtrex'], names"
+      - name: run the installed command line
+        run: |
+          wheel="$(ls dist/gtrex-*.whl)"
+          version="$(basename "$wheel" | cut -d- -f2)"
+          cd "$RUNNER_TEMP"
+          clean/bin/python -c "import gtrex; print(gtrex.__version__, gtrex.__file__)"
+          test "$(clean/bin/gtrex --version)" = "$version"
+          test "$(clean/bin/python -m gtrex --version)" = "$version"
+          printf '%s\n' 'The committee approved the budget on Tuesday.' > source.txt
+          printf '%s\n' '{"id": "q1", "claim": "approved the budget", "source_path": "source.txt"}' > claims.jsonl
+          clean/bin/gtrex verify claims.jsonl -o certified.jsonl --manifest run.json
+          clean/bin/python -c "import json; record = json.loads(open('certified.jsonl', encoding='utf-8').readline()); assert record['gtrex']['verdict'] == 'grounded', record"
+          clean/bin/python -c "import json; tool = json.load(open('run.json', encoding='utf-8'))['tool']; assert tool['version'] == '$version', tool"
+      - name: packaging tests on the built archives, and the PROV round trip
+        env:
+          GTREX_DIST: dist
+          GTREX_REQUIRE_PROV: "1"
+        run: |
+          pip install ".[test]"
+          pytest tests/test_packaging.py tests/test_prov_export.py

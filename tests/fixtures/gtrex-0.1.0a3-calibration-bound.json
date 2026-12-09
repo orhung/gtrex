@@ -1,0 +1,43 @@
+{
+  "schema": "gtrex/calibration/1",
+  "threshold": 0.8,
+  "acceptance_rule": "score >= threshold",
+  "method": "learn_then_test_binomial",
+  "method_revision": 2,
+  "target": "joint_false_acceptance",
+  "stage": "alignment_score_filter",
+  "alpha": 0.05,
+  "delta": 0.05,
+  "n": 100,
+  "guarantee": "With probability >= 0.950 over the calibration draw, P(score >= threshold AND the repair is unfaithful) <= 0.050 for a claim drawn like the calibration claims that reaches the alignment-score filter -- provided the calibration examples are independent draws from the claims the threshold will be used on. A joint rate, not P(unfaithful | accepted); claims accepted at verification or by fragment salvage are not covered.",
+  "guarantee_status": "conditional",
+  "assumptions": {
+    "independent_examples": "assumed, not checked",
+    "group_check": "passed",
+    "allow_repeated_groups": false,
+    "repeated_groups_present": false,
+    "repeated_groups": 0,
+    "distinct_groups": 100,
+    "examples_without_group": 0
+  },
+  "binding": {
+    "pre_threshold_fingerprint": "22e47e55a1e5056c",
+    "scorer_fingerprint": "b78aa1a19dee12f2",
+    "verifier_revision": 3,
+    "scorer_revision": 3,
+    "calibrated_under_policy": "c540cc84c7ae2d6d",
+    "gtrex_version": "0.1.0a3"
+  },
+  "data_sha256": "3da4d8a0ddd37522925ecc66c22018d4b22528c1274745c0dc76d7e0cfe9f57b",
+  "empirical": {
+    "accepted": 100,
+    "violations": 0,
+    "marginal_false_acceptance": 0.0,
+    "acceptance_rate": 1.0,
+    "conditional_false_acceptance": 0.0,
+    "p_value": 0.005920529220334023
+  },
+  "notes": [
+    "candidates: the observed scores at full precision, plus 1.0; the threshold is the least conservative certifiable one among them"
+  ]
+}
