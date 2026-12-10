@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/orhung/gtrex/raw/main/docs/assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://github.com/orhung/gtrex/raw/main/docs/assets/banner-light.svg">
-    <img alt="gTrex. Short arms, holds only what belongs. A T. rex skeleton stands on a source sentence. One quotation is grounded at offsets 33 to 80. One with a changed number is unlocated." src="https://github.com/orhung/gtrex/raw/main/docs/assets/banner.svg" width="100%">
+    <img alt="gTrex. Short arms, holds only what belongs. A T. rex skeleton stands on a source sentence. One quotation is grounded at offsets 27 to 76. One with a changed number is unlocated." src="https://github.com/orhung/gtrex/raw/main/docs/assets/banner.svg" width="100%">
   </picture>
 </p>
 
@@ -45,14 +45,14 @@ lists other installers.
 from gtrex import Verifier
 
 verifier = Verifier(
-    "From the minutes of 23 May 1840. "
-    "The board set the berth dues at 12 crowns a day."
+    "Risk factors and business.\n"
+    "A meteor 12 miles wide would close every location."
 )
-found = verifier.verify("the board set the berth dues at 12 crowns a day")
-changed = verifier.verify("The board set the berth dues at 21 crowns a day.")
+found = verifier.verify("a meteor 12 miles wide would close every location")
+changed = verifier.verify("A meteor 21 miles wide would close every location.")
 
 assert (found.verdict, found.tier) == ("grounded", "case")   # found, ignoring case
-assert (found.start, found.end) == (33, 80)                  # where in the source
+assert (found.start, found.end) == (27, 76)                  # where in the source
 assert changed.verdict == "unlocated"                        # one figure differs
 ```
 
@@ -75,6 +75,8 @@ deterministically with gTrex. The other two need a reader or a model.
 - **Export audit (`gtrex audit-export`)**: checks exported answer tables for populated fields that are missing evidence.
 - **Zero runtime dependencies**: pure Python standard library (3.10 to 3.14), plus a command-line interface (`gtrex`), a coding-agent skill (`skills/gtrex`), and optional W3C PROV-JSON export (`paper/prov_export.py`).
 
+In the paper's Corpus B benchmark (33,372 quotations across ten models), `gtrex` verifies all 33,372 quotations in 5.45 s on one CPU core (~0.16 ms each): 32,251 (96.6%) verify as given, guarded repair substitutes source text for 805 of the remaining 1,121, and 316 (under 1%) are left to go back to a model.
+
 **[groundedextraction.com](https://groundedextraction.com)** ·
 **[Guide](https://github.com/orhung/gtrex/blob/main/docs/guide.md)** ·
 **[Decisions](https://github.com/orhung/gtrex/blob/main/docs/DECISIONS.md)** ·
@@ -86,6 +88,24 @@ A. Orhun Gun and P. J. Liang, “gTrex: Making LLM extractions auditable. Compli
 [arXiv:2612.09958](https://arxiv.org/abs/2612.09958).
 
 To refer to gTrex, please cite the paper.
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@inproceedings{gun2026gtrex,
+  author        = {Gun, A. Orhun and Liang, Pierre Jinghong},
+  title         = {{gTrex}: Making {LLM} Extractions Auditable. Compliance-Grade Provenance with Five Levels of Grounding and Guarded Repair},
+  booktitle     = {2026 IEEE International Conference on Big Data (BigData)},
+  address       = {Phoenix, AZ, USA},
+  year          = {2026},
+  eprint        = {2612.09958},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2612.09958}
+}
+```
+
+</details>
 
 ## License
 

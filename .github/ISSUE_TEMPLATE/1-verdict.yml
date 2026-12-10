@@ -39,7 +39,7 @@ body:
     id: got
     attributes:
       label: Verdict, tier and offsets you got
-      placeholder: grounded at tier case, [33:80]
+      placeholder: grounded at tier case, [27:76]
     validations:
       required: true
   - type: input
@@ -47,7 +47,7 @@ body:
     attributes:
       label: For a location check, the start and the exclusive end you gave
       description: Leave empty unless you called `verify_at` or ran `gtrex verify --at-offsets`.
-      placeholder: "33, 80"
+      placeholder: "27, 76"
     validations:
       required: false
   - type: input

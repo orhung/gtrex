@@ -36,6 +36,9 @@ preferred-citation:
   collection-title: "Proceedings of the IEEE International Conference on Big Data (BigData)"
   conference:
     name: "IEEE International Conference on Big Data (BigData)"
+    city: "Phoenix"
+    region: "AZ"
+    country: "US"
   year: 2026
   url: "https://arxiv.org/abs/2612.09958"
   identifiers:
